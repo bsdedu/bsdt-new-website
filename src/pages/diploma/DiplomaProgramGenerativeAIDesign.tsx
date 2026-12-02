@@ -9,6 +9,8 @@ import { ScheduleSection } from '@/components/diploma/GenerativeAIDesign/Schedul
 import { HybridLearningSection } from '@/components/diploma/shared/HybridLearningSection';
 import { GenerativeAIPhotosSection } from '@/components/diploma/GenerativeAIDesign/GenerativeAIPhotosSection';
 
+import { CertificationPathwaySection } from '@/components/diploma/shared/CertificationPathwaySection';
+
 import { EnquiryFormSection } from '@/components/home/EnquiryFormSection';
 
 const DiplomaProgramGenerativeAIDesign: React.FC = () => {
@@ -30,6 +32,7 @@ const DiplomaProgramGenerativeAIDesign: React.FC = () => {
         <GenerativeAIPhotosSection />
         <ScheduleSection />
         <HybridLearningSection />
+        <CertificationPathwaySection />
         <ProgramFeatures />
 
         <EnquiryFormSection />

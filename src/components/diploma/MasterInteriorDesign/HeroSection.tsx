@@ -1,3 +1,4 @@
+import { diplomaDurationLabel } from '../shared/programmeStructure';
 import React from 'react';
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
@@ -17,14 +18,14 @@ export const HeroSection: React.FC = () => {
             </h1>
             
             <p className="text-lg text-foreground/80 max-w-xl">
-              An advanced 20-month (16+4) hybrid programme (3 days a week) that develops comprehensive expertise in residential design, combining advanced space planning, construction detailing, and project management through online and offline learning.
+              An advanced 12-month (8 + 4) hybrid programme (3 days a week) that develops comprehensive expertise in residential design, combining advanced space planning, construction detailing, and project management through online and offline learning.
             </p>
             
             
             <div className="max-w-lg space-y-3 rounded-xl border border-bsd-orange/15 bg-white/90 px-6 py-5 shadow-sm">
               <div className="flex items-start gap-3">
                 <Clock className="w-5 h-5 text-bsd-orange mt-0.5 shrink-0" />
-                <span className="text-sm font-medium text-bsd-gray">20 (16+4) Months Duration</span>
+                <span className="text-sm font-medium text-bsd-gray">{diplomaDurationLabel} Duration</span>
               </div>
               <div className="flex items-start gap-3">
                 <Calendar className="w-5 h-5 text-bsd-orange mt-0.5 shrink-0" />

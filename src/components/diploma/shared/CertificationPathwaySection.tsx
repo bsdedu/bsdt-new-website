@@ -1,19 +1,10 @@
 import React from 'react';
 import { RevealSection } from '@/components/ui-elements/RevealSection';
 import { Badge } from '@/components/ui/badge';
-import { Briefcase, FileCheck, Award, ArrowRight } from 'lucide-react';
+import { Briefcase, FileCheck, Award } from 'lucide-react';
+import { diplomaProgrammeDescription } from './programmeStructure';
 
-interface CertificationPathwaySectionProps {
-  academicMonths?: number;
-  semesterCount?: number;
-  introText?: string;
-}
-
-export const CertificationPathwaySection: React.FC<CertificationPathwaySectionProps> = ({
-  academicMonths = 16,
-  semesterCount = 3,
-  introText
-}) => {
+export const CertificationPathwaySection: React.FC = () => {
   return (
     <section className="py-16 bg-gradient-to-b from-white to-bsd-light-gray/30">
       <div className="container mx-auto px-6 md:px-8">
@@ -24,7 +15,7 @@ export const CertificationPathwaySection: React.FC<CertificationPathwaySectionPr
               The 3+1 <span className="text-bsd-orange">Advantage</span>
             </h2>
               <p className="mt-4 text-foreground/70">
-                {introText ?? `Following the ${academicMonths}-month academic program (${semesterCount} semesters of 4 months each), students enter the 3+1 Internship Advantage—three months of industry internship and one month of guided portfolio development. Expert portfolio reviews and dual certification ensure graduates enter the job market with professional validation and a clear competitive edge.`}
+                {diplomaProgrammeDescription}
               </p>
           </div>
         </RevealSection>
@@ -35,8 +26,8 @@ export const CertificationPathwaySection: React.FC<CertificationPathwaySectionPr
               <div className="w-14 h-14 rounded-xl bg-bsd-orange/10 flex items-center justify-center mx-auto mb-4">
                 <Briefcase className="w-7 h-7 text-bsd-orange" />
               </div>
-              <h3 className="text-lg font-semibold text-bsd-gray mb-2">3-Month Internship</h3>
-              <p className="text-sm text-foreground/70">Gain real-world industry experience through a structured internship placement</p>
+              <h3 className="text-lg font-semibold text-bsd-gray mb-2">Minimum 3-Month Industry Internship</h3>
+              <p className="text-sm text-foreground/70">After portfolio development, gain real-world industry experience through a minimum three-month internship included within the 12-month programme</p>
             </div>
 
             <div className="bg-white rounded-2xl p-6 border border-bsd-orange/10 shadow-sm text-center">
@@ -44,7 +35,7 @@ export const CertificationPathwaySection: React.FC<CertificationPathwaySectionPr
                 <FileCheck className="w-7 h-7 text-bsd-orange" />
               </div>
               <h3 className="text-lg font-semibold text-bsd-gray mb-2">1-Month Portfolio Development</h3>
-              <p className="text-sm text-foreground/70">Build a professional portfolio with guided mentorship and expert reviews</p>
+              <p className="text-sm text-foreground/70">Following 8 months of academic learning, develop an industry-ready portfolio and prepare for your career before the internship</p>
             </div>
 
             <div className="bg-white rounded-2xl p-6 border border-bsd-orange/10 shadow-sm text-center">

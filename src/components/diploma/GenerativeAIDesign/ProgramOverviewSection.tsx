@@ -19,7 +19,7 @@ export const ProgramOverviewSection: React.FC = () => {
               Integrate AI Into Real-World Design Production
             </h2>
             <p className="mt-4 text-foreground/70">
-              The Professional Diploma in Generative AI for Design Practice (PD in Gen AI) is a 6-month Saturday program focused on how artificial intelligence is transforming design workflows across architecture, interiors, visual communication, and digital design.
+              The Professional Diploma in Generative AI for Design Practice (PD in Gen AI) is a 12-month programme (8 + 4) with Saturday classes focused on how artificial intelligence is transforming design workflows across architecture, interiors, visual communication, and digital design.
             </p>
           </div>
         </RevealSection>

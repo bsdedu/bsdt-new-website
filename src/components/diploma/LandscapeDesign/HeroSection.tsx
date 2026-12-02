@@ -1,3 +1,4 @@
+import { diplomaDurationLabel } from '../shared/programmeStructure';
 
 import React from 'react';
 import { Badge } from "@/components/ui/badge";
@@ -18,7 +19,7 @@ export const HeroSection: React.FC = () => {
             
             <div className="text-lg text-foreground/80 max-w-xl space-y-4">
               <p>
-                The Professional / Post Graduate Diploma in Landscape Design is a 12-month, studio-based program focused on creating functional, sustainable, and visually engaging outdoor environments.
+                The Professional / Post Graduate Diploma in Landscape Design is a 12-month (8 + 4), studio-based program focused on creating functional, sustainable, and visually engaging outdoor environments.
               </p>
               <p>
                 Students explore landscape planning, planting design, horticulture, ecology, landscape engineering, digital visualization, costing, and execution through hands-on projects ranging from gardens and residences to resorts and public spaces.
@@ -29,7 +30,7 @@ export const HeroSection: React.FC = () => {
             <div className="max-w-lg space-y-3 rounded-xl border border-bsd-orange/15 bg-white/90 px-6 py-5 shadow-sm">
               <div className="flex items-start gap-3">
                 <Clock className="w-5 h-5 text-bsd-orange mt-0.5 shrink-0" />
-                <span className="text-sm font-medium text-bsd-gray">12 (8+4) Months Duration</span>
+                <span className="text-sm font-medium text-bsd-gray">{diplomaDurationLabel} Duration</span>
               </div>
               <div className="flex items-start gap-3">
                 <Calendar className="w-5 h-5 text-bsd-orange mt-0.5 shrink-0" />

@@ -11,7 +11,7 @@ export const CurriculumTab: React.FC = () => {
         <div className="text-center">
           <h3 className="text-2xl font-bold text-bsd-gray mb-4">Post Graduate Diploma Curriculum Structure</h3>
           <p className="text-foreground/70 max-w-3xl mx-auto">
-            A comprehensive 20-month (16+4) program (3 days a week) structured into four progressive semesters of 4 months each, plus 3 months internship and 1 month portfolio development, building advanced expertise in residential design, construction, and project management.
+            A comprehensive 12-month programme (8 + 4), three days a week, with 8 academic months across two semesters of 4 months each. Each semester includes two learning blocks of 2 months. Academic learning is followed by one month of structured portfolio development and career preparation, then a minimum three-month industry internship, all included within the total 12 months.
           </p>
         </div>
 
@@ -20,8 +20,8 @@ export const CurriculumTab: React.FC = () => {
           <Card>
             <CardHeader>
               <div className="flex justify-between items-start">
-                <CardTitle className="text-xl">Semester 1: Foundations of Residential Design and Architectural Development</CardTitle>
-                <Badge variant="outline">4 months</Badge>
+                <CardTitle className="text-xl">Semester 1 — Learning Block 1: Foundations of Residential Design and Architectural Development</CardTitle>
+                <Badge variant="outline">2 months</Badge>
               </div>
             </CardHeader>
             <CardContent>
@@ -60,8 +60,8 @@ export const CurriculumTab: React.FC = () => {
           <Card>
             <CardHeader>
               <div className="flex justify-between items-start">
-                <CardTitle className="text-xl">Semester 2: Residential Design Development and Technical Integration</CardTitle>
-                <Badge variant="outline">4 months</Badge>
+                <CardTitle className="text-xl">Semester 1 — Learning Block 2: Residential Design Development and Technical Integration</CardTitle>
+                <Badge variant="outline">2 months</Badge>
               </div>
             </CardHeader>
             <CardContent>
@@ -106,8 +106,8 @@ export const CurriculumTab: React.FC = () => {
           <Card>
             <CardHeader>
               <div className="flex justify-between items-start">
-                <CardTitle className="text-xl">Semester 3: Professional Residential Practice and Project Execution</CardTitle>
-                <Badge variant="outline">4 months</Badge>
+                <CardTitle className="text-xl">Semester 2 — Learning Block 1: Professional Residential Practice and Project Execution</CardTitle>
+                <Badge variant="outline">2 months</Badge>
               </div>
             </CardHeader>
             <CardContent>
@@ -152,8 +152,8 @@ export const CurriculumTab: React.FC = () => {
           <Card>
             <CardHeader>
               <div className="flex justify-between items-start">
-                <CardTitle className="text-xl">Semester 4: Residential Thesis and Sustainable Future Housing</CardTitle>
-                <Badge variant="outline">4 months</Badge>
+                <CardTitle className="text-xl">Semester 2 — Learning Block 2: Residential Thesis and Sustainable Future Housing</CardTitle>
+                <Badge variant="outline">2 months</Badge>
               </div>
             </CardHeader>
             <CardContent>
@@ -182,7 +182,7 @@ export const CurriculumTab: React.FC = () => {
           <CardContent>
             <div className="text-center mb-6">
               <p className="text-foreground/70">
-                By the end of the 20 months, graduates will be able to:
+                By the end of the 12-month programme, graduates will be able to:
               </p>
             </div>
             <div className="grid md:grid-cols-2 gap-8">

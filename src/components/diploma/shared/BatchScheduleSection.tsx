@@ -4,13 +4,9 @@ import { RevealSection } from "@/components/ui-elements/RevealSection";
 import { Badge } from "@/components/ui/badge";
 import { Calendar, Clock, Monitor, Users } from "lucide-react";
 
-interface BatchScheduleSectionProps {
-  totalDuration?: string;
-}
+import { diplomaDurationLabel } from './programmeStructure';
 
-export const BatchScheduleSection: React.FC<BatchScheduleSectionProps> = ({
-  totalDuration = "16 months (3 semesters + internship & portfolio)"
-}) => {
+export const BatchScheduleSection: React.FC = () => {
   const batches = [
     {
       name: "Batch 1",
@@ -124,12 +120,12 @@ export const BatchScheduleSection: React.FC<BatchScheduleSectionProps> = ({
                   <div className="flex items-center space-x-3">
                     <div className="w-2 h-2 bg-bsd-gray rounded-full"></div>
                     <span className="font-medium">Total Duration:</span>
-                    <span className="text-foreground/70">{totalDuration}</span>
+                    <span className="text-foreground/70">{diplomaDurationLabel} — includes portfolio development and internship</span>
                   </div>
                   <div className="flex items-center space-x-3">
                     <div className="w-2 h-2 bg-bsd-gray rounded-full"></div>
                     <span className="font-medium">Each Semester:</span>
-                    <span className="text-foreground/70">4 months classes per semester</span>
+                    <span className="text-foreground/70">2 semesters of 4 months each (8 academic months)</span>
                   </div>
                 </div>
               </CardContent>

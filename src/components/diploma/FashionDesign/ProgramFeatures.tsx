@@ -9,7 +9,7 @@ export const ProgramFeatures: React.FC = () => {
     {
       icon: <Zap className="w-6 h-6 text-bsd-orange" />,
       title: "Accelerated Learning",
-      description: "Master fashion design fundamentals and advanced techniques in just 8 months with our intensive, focused curriculum."
+      description: "Master fashion design fundamentals across 8 academic months in two semesters, followed by one month of portfolio development and career preparation and a minimum three-month industry internship, included within the 12-month programme."
     },
     {
       icon: <Briefcase className="w-6 h-6 text-bsd-orange" />,

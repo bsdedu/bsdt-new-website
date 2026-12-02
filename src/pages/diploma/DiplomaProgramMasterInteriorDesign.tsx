@@ -19,7 +19,7 @@ const DiplomaProgramMasterInteriorDesign: React.FC = () => {
         <title>Post Graduate Diploma in Residential Architecture and Design | BSD Design School</title>
         <meta 
           name="description" 
-          content="An advanced 20-month (16+4) master-level diploma program in residential design (3 days a week) that provides comprehensive expertise in space planning, construction detailing, building systems, and project management for creating innovative residential environments and housing solutions." 
+          content="An advanced 12-month (8 + 4) master-level diploma program in residential design (3 days a week) that provides comprehensive expertise in space planning, construction detailing, building systems, and project management for creating innovative residential environments and housing solutions."
         />
         <meta name="keywords" content="master diploma residential design, advanced residential design, space planning, construction detailing, building systems, project management, residential architecture, housing design, BSD Design School" />
         <link rel="canonical" href="/academics/master-diploma-in-interior-design" />
@@ -32,12 +32,8 @@ const DiplomaProgramMasterInteriorDesign: React.FC = () => {
         <ProgramOverviewSection />
         <MasterInteriorPhotosSection />
         <HybridLearningSection />
-        <CertificationPathwaySection
-          academicMonths={20}
-          semesterCount={4}
-          introText="Following the 20-month program (16 + 4), students enter the 3+1 Internship Advantage - One month of structured portfolio and career development, culminating in an industry-ready portfolio, followed by a minimum three-month internship designed to help graduates transition confidently into the professional world."
-        />
-        <BatchScheduleSection totalDuration="20 months (4 semesters + internship & portfolio)" />
+        <CertificationPathwaySection />
+        <BatchScheduleSection />
         <ProgramFeatures />
         
         <EnquiryFormSection />

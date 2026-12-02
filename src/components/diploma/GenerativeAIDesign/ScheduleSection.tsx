@@ -15,7 +15,7 @@ export const ScheduleSection: React.FC = () => {
               Weekend Learning, Real-World Skills
             </h2>
             <p className="mt-4 text-foreground/70">
-              A compact 6-month program with classes every Saturday—delivered through a hybrid model combining online learning with hands-on offline sessions.
+              A 12-month programme (8 + 4) with Saturday classes across two academic semesters, followed by one month of portfolio development and career preparation and a minimum three-month industry internship, all included within the total duration.
             </p>
           </div>
         </RevealSection>
@@ -27,8 +27,8 @@ export const ScheduleSection: React.FC = () => {
                 <div className="w-14 h-14 rounded-xl bg-bsd-orange/10 flex items-center justify-center mx-auto mb-4">
                   <Clock className="w-7 h-7 text-bsd-orange" />
                 </div>
-                <h3 className="text-lg font-semibold text-bsd-gray mb-2">6-Month Duration</h3>
-                <p className="text-sm text-foreground/70">Intensive, focused curriculum completed in just six months</p>
+                <h3 className="text-lg font-semibold text-bsd-gray mb-2">12-Month Programme (8 + 4)</h3>
+                <p className="text-sm text-foreground/70">8 months of academic learning plus 4 months of portfolio development and industry internship</p>
               </CardContent>
             </Card>
 

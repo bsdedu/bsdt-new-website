@@ -70,12 +70,12 @@ export const CurriculumTab: React.FC = () => {
     <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
       <Card className="col-span-1 md:col-span-2">
         <CardHeader>
-          <h3 className="text-xl font-semibold text-bsd-gray">Course Structure (6 Months)</h3>
+          <h3 className="text-xl font-semibold text-bsd-gray">Course Structure (12 Months: 8 + 4)</h3>
         </CardHeader>
         <CardContent>
           <div className="space-y-6">
             <p className="text-foreground/70">
-              The Professional Diploma in Generative AI for Design Practice is structured across six progressive phases—from AI foundations to portfolio-ready professional practice.
+              The Professional Diploma in Generative AI for Design Practice includes 8 months of academic learning across two semesters and six progressive phases, followed by one month of structured portfolio development and career preparation and a minimum three-month industry internship within the total 12 months.
             </p>
 
             <div className="space-y-6">

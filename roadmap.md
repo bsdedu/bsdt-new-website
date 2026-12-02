@@ -12,3 +12,6 @@
 - [x] Replace the four Software Testing & QE gallery photos with the three newly supplied images.
 - [x] Set the Landscape Design 3+1 Advantage intro to the 12-month program (8 + 4).
 - [x] Update every remaining 16-month mention on the Landscape Design page to 12 months (8 + 4); verify the page.
+
+- [x] Update all Diploma pages to the inclusive 12-month (8 + 4) timeline.
+- [x] Verify academic, portfolio and internship durations across every Diploma route.

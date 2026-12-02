@@ -1,3 +1,4 @@
+import { diplomaDurationLabel } from '../shared/programmeStructure';
 import React from 'react';
 import { Button } from '@/components/ui/button';
 import { HardHat, Clock, Calendar, Award } from 'lucide-react';
@@ -14,12 +15,12 @@ export const HeroSection: React.FC = () => {
               <span className="text-bsd-orange">Interior Construction &amp; Project Management</span>
             </h1>
             <p className="text-lg text-foreground/80 max-w-xl">
-              A 16-month (12+4) practice-oriented programme, three days a week, that prepares professionals to understand, coordinate, manage, and deliver interior construction projects from drawings to completion.
+              A 12-month (8 + 4) practice-oriented programme, three days a week, that prepares professionals to understand, coordinate, manage, and deliver interior construction projects from drawings to completion.
             </p>
             <div className="max-w-lg space-y-3 rounded-xl border border-bsd-orange/15 bg-white/90 px-6 py-5 shadow-sm">
               <div className="flex items-start gap-3">
                 <Clock className="w-5 h-5 text-bsd-orange mt-0.5 shrink-0" />
-                <span className="text-sm font-medium text-bsd-gray">16 (12+4) Months Duration</span>
+                <span className="text-sm font-medium text-bsd-gray">{diplomaDurationLabel} Duration</span>
               </div>
               <div className="flex items-start gap-3">
                 <Calendar className="w-5 h-5 text-bsd-orange mt-0.5 shrink-0" />

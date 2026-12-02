@@ -18,7 +18,7 @@ const DiplomaProgramIntegratedConstructionMgmt: React.FC = () => {
         <title>Post Graduate Diploma in Interior Construction & Project Management | BSD</title>
         <meta
           name="description"
-          content="A 16-month (12+4) Post Graduate Diploma in Interior Construction & Project Management covering construction technology, drawing interpretation, BOQ, costing, procurement, scheduling, site execution, quality and safety."
+          content="A 12-month (8 + 4) Post Graduate Diploma in Interior Construction & Project Management covering construction technology, drawing interpretation, BOQ, costing, procurement, scheduling, site execution, quality and safety."
         />
         <meta name="keywords" content="PGD in ICPM, interior construction, interior project management, BOQ, estimation, costing, site execution, turnkey interiors, BSD Design School" />
         <link rel="canonical" href="/academics/professional-diploma-interior-construction-project-management" />
@@ -32,9 +32,7 @@ const DiplomaProgramIntegratedConstructionMgmt: React.FC = () => {
         <ProgramOverviewSection />
         <MasterInteriorPhotosSection />
         <HybridLearningSection />
-        <CertificationPathwaySection
-          introText="Following the 16-month program (12 + 4), students enter the 3+1 Internship Advantage—One month of structured portfolio and career development, culminating in an industry-ready portfolio, followed by a minimum three-month internship designed to help graduates transition confidently into the professional world."
-        />
+        <CertificationPathwaySection />
         <BatchScheduleSection />
         <ProgramFeatures />
         <EnquiryFormSection />

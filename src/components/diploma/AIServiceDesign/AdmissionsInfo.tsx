@@ -1,3 +1,4 @@
+import { diplomaDurationLabel } from '../shared/programmeStructure';
 import React from 'react';
 import { RevealSection } from "@/components/ui-elements/RevealSection";
 import { Badge } from "@/components/ui/badge";
@@ -61,7 +62,7 @@ export const AdmissionsInfo: React.FC = () => {
                 <div className="space-y-4">
                   <div>
                     <h4 className="font-semibold text-bsd-gray">Duration</h4>
-                    <p className="text-foreground/70">8 Months Intensive</p>
+                    <p className="text-foreground/70">{diplomaDurationLabel} — 8 academic months (2 semesters), 1 month portfolio & career preparation, minimum 3-month internship included</p>
                   </div>
                   <div>
                     <h4 className="font-semibold text-bsd-gray">Program Structure</h4>

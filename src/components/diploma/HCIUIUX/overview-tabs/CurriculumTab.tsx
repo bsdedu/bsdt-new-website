@@ -90,7 +90,7 @@ export const CurriculumTab: React.FC = () => {
         <CardContent>
           <div className="space-y-6">
             <p className="text-foreground/70">
-              The Professional Diploma in HCI for UI/UX is a 12-month comprehensive program divided into modules that build upon each other. Each module combines theoretical knowledge with practical applications to ensure a well-rounded skill set.
+              The Professional Diploma in HCI for UI/UX is a 12-month programme (8 + 4) with 8 months of academic learning across two semesters and six modules, followed by one month of structured portfolio development and career preparation, then a minimum three-month industry internship included within the total duration.
             </p>
 
             <div className="space-y-4">

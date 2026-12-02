@@ -34,7 +34,7 @@ export const ProgramOverviewSection: React.FC = () => {
                   'Complete interior project execution training from drawings to completion',
                   'Strong focus on the design-to-execution gap in the interior industry',
                   'Professional training in BOQ, quantity estimation, costing, billing and contracts',
-                  '16 months total — 12 months coursework + 4 months internship (3 days a week)'
+                  '12 months (8 + 4) total — 8 academic months across 2 semesters, 1 month portfolio and career preparation, then a minimum 3-month industry internship included (3 days a week)'
 
                 ].map((t) => (
                   <div key={t} className="flex items-start gap-3">

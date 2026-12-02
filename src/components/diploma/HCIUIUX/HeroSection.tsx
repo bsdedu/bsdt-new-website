@@ -1,3 +1,4 @@
+import { diplomaDurationLabel } from '../shared/programmeStructure';
 
 import React from 'react';
 import { Badge } from "@/components/ui/badge";
@@ -16,7 +17,7 @@ export const HeroSection: React.FC = () => {
                 <Wifi className="w-3 h-3" /> Hybrid – Online & Offline
               </Badge>
               <Badge variant="outline" className="flex items-center gap-1.5 border-bsd-orange/30 text-bsd-orange">
-                <Clock className="w-3 h-3" /> 6 Months
+                <Clock className="w-3 h-3" /> {diplomaDurationLabel}
               </Badge>
               <Badge variant="outline" className="flex items-center gap-1.5 border-bsd-orange/30 text-bsd-orange">
                 <Calendar className="w-3 h-3" /> Saturdays Only
@@ -32,13 +33,13 @@ export const HeroSection: React.FC = () => {
             </h1>
             
             <p className="text-lg text-foreground/80 max-w-xl">
-              A focused 6-month weekend program designed for working professionals and graduates. Delivered through a hybrid model combining online sessions with hands-on offline engagement at our Bangalore campus.
+              A focused 12-month (8 + 4) weekend program designed for working professionals and graduates. Delivered through a hybrid model combining online sessions with hands-on offline engagement at our Bangalore campus.
             </p>
             
             <div className="max-w-lg space-y-3 rounded-xl border border-bsd-orange/15 bg-white/90 px-6 py-5 shadow-sm">
               <div className="flex items-start gap-3">
                 <Clock className="w-5 h-5 text-bsd-orange mt-0.5 shrink-0" />
-                <span className="text-sm font-medium text-bsd-gray">6 Months Duration (Saturday Classes)</span>
+                <span className="text-sm font-medium text-bsd-gray">{diplomaDurationLabel} Duration (Saturday Classes)</span>
               </div>
               <div className="flex items-start gap-3">
                 <Calendar className="w-5 h-5 text-bsd-orange mt-0.5 shrink-0" />

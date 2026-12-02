@@ -19,7 +19,7 @@ export const HeroSection: React.FC = () => {
             </h1>
             
             <p className="text-lg text-foreground/80 max-w-xl">
-              This program is currently under development. Stay tuned for an exciting 8-month hybrid programme blending live online learning with hands-on offline sessions.
+              This program is currently under development. Stay tuned for an exciting 12-month (8 + 4) hybrid programme blending live online learning with hands-on offline sessions.
             </p>
             
             <div className="flex flex-wrap gap-4 pt-4">

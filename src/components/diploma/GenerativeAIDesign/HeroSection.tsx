@@ -1,3 +1,4 @@
+import { diplomaDurationLabel } from '../shared/programmeStructure';
 
 import React from 'react';
 import { Badge } from "@/components/ui/badge";
@@ -16,7 +17,7 @@ export const HeroSection: React.FC = () => {
                 <Wifi className="w-3 h-3" /> Hybrid – Online & Offline
               </Badge>
               <Badge variant="outline" className="flex items-center gap-1.5 border-bsd-orange/30 text-bsd-orange">
-                <Clock className="w-3 h-3" /> 6 Months
+                <Clock className="w-3 h-3" /> {diplomaDurationLabel}
               </Badge>
               <Badge variant="outline" className="flex items-center gap-1.5 border-bsd-orange/30 text-bsd-orange">
                 <Calendar className="w-3 h-3" /> Saturdays Only
@@ -32,7 +33,7 @@ export const HeroSection: React.FC = () => {
             </h1>
             
             <p className="text-lg text-foreground/80 max-w-xl">
-              A 6-month Saturday program on integrating AI into real-world design workflows across architecture, interiors, visual communication, and digital design—built for speed, scalability, and real-world application.
+              A 12-month (8 + 4) Saturday program on integrating AI into real-world design workflows across architecture, interiors, visual communication, and digital design—built for speed, scalability, and real-world application.
             </p>
             
             <div className="flex flex-wrap gap-4 pt-4">

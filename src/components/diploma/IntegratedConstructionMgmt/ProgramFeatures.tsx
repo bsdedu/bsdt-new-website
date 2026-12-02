@@ -10,8 +10,8 @@ export const ProgramFeatures: React.FC = () => {
     { icon: ClipboardCheck, title: 'BOQ, Costing & Billing', text: 'Professional training in quantity estimation, BOQ, costing, billing, and contracts.' },
     { icon: Cog, title: 'Planning & Procurement', text: 'Construction planning, scheduling, procurement, and resource coordination.' },
     { icon: HardHat, title: 'Site Operations & Safety', text: 'Hands-on understanding of site operations, quality control, and construction safety.' },
-    { icon: Building2, title: '3-Month Professional Internship', text: 'Dedicated industry internship plus a capstone simulating a complete interior construction project.' },
-    { icon: Calendar, title: 'Working-Friendly Schedule', text: '16 months (12+4), three days a week — structured for students and working professionals.' },
+    { icon: Building2, title: 'Minimum 3-Month Industry Internship', text: 'A minimum three-month industry internship after one month of portfolio development and career preparation, included within the total 12-month programme.' },
+    { icon: Calendar, title: 'Working-Friendly Schedule', text: '12 months (8 + 4), three days a week — structured for students and working professionals.' },
   ];
 
   return (

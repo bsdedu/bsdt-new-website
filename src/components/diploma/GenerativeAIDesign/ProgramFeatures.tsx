@@ -28,9 +28,9 @@ export const ProgramFeatures: React.FC = () => {
                 <div className="w-12 h-12 rounded-xl bg-bsd-orange/10 flex items-center justify-center mb-4">
                   <Clock className="w-6 h-6 text-bsd-orange" />
                 </div>
-                <h3 className="text-xl font-bold text-bsd-gray mb-3">6-Month Focused Format</h3>
+                <h3 className="text-xl font-bold text-bsd-gray mb-3">12-Month Programme (8 + 4)</h3>
                 <p className="text-foreground/70">
-                  Complete the diploma in just 6 months with Saturday-only classes—designed for working professionals and design graduates.
+                  Complete 8 months of academic learning across two semesters with Saturday-only classes, then one month of portfolio and career preparation and a minimum three-month industry internship, all within the 12-month programme.
                 </p>
               </CardContent>
             </Card>

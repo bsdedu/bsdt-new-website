@@ -15,7 +15,7 @@ export const ProgramOverviewSection: React.FC = () => {
           <div className="text-center max-w-3xl mx-auto mb-12">
             <Badge variant="bsdOrange" className="mb-4">PROGRAM OVERVIEW</Badge>
             <h2 className="text-3xl md:text-4xl font-display font-bold text-bsd-gray">
-              Master Fashion Design in 8 Months
+              Master Fashion Design in 12 Months (8 + 4)
             </h2>
             <p className="mt-4 text-foreground/70">
               Our intensive Professional Diploma in Fashion Design combines creative expression 
