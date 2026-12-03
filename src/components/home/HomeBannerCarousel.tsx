@@ -72,7 +72,7 @@ export const HomeBannerCarousel: React.FC = () => {
       subtitle: "Global Exposure",
       description: "Hands-on internship opportunities with global studios and industry partners — international exposure, professional networks, and real-world project experience.",
       ctaLabel: "Discover Internships",
-      ctaHref: "/we-go-beyond-curriculum"
+      ctaHref: "/international-internships"
     },
     {
       image: tutelrHero,

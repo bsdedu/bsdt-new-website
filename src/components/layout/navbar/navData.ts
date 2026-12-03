@@ -89,7 +89,7 @@ export const navStructure: NavStructure[] = [
         title: 'BSDT ADVANTAGE',
         items: [
           { name: 'Studio BSD', href: '/studio-bsd' },
-          { name: 'International Internships', href: '/we-go-beyond-curriculum' },
+          { name: 'International Internships', href: '/international-internships' },
           { name: 'We Go Beyond Curriculum', href: '/we-go-beyond-curriculum' }
         ]
       },

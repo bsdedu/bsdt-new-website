@@ -38,6 +38,7 @@ import ScheduleVisit from "./pages/admissions/ScheduleVisit";
 import Faculty from "./pages/admissions/Faculty";
 import StudioBSD from "./pages/admissions/StudioBSD";
 import BeyondCurriculum from "./pages/admissions/BeyondCurriculum";
+import InternationalInternships from "./pages/InternationalInternships";
 import FAQs from "./pages/admissions/FAQs";
 import PlacementReport from "./pages/PlacementReport";
 import HostelTransport from "./pages/campus-life/HostelTransport";
@@ -175,6 +176,7 @@ const App = () => {
                 <Route path="/faculty" element={<Faculty />} />
                 <Route path="/studio-bsd" element={<StudioBSD />} />
                 <Route path="/we-go-beyond-curriculum" element={<BeyondCurriculum />} />
+                <Route path="/international-internships" element={<InternationalInternships />} />
                 <Route path="/request-information" element={<FAQs />} />
                 <Route
                   path="/design-studio-2"

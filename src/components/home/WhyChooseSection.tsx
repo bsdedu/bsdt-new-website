@@ -65,7 +65,7 @@ export const WhyChooseSection: React.FC = () => {
       icon: <Plane className="w-7 h-7 text-bsd-orange" />,
       title: "International Internships",
       description: "Hands-on internship opportunities with global studios and industry partners — gaining international exposure, professional networks, and real-world project experience.",
-      href: "/we-go-beyond-curriculum",
+      href: "/international-internships",
       image: advantageInternships
     },
     {
