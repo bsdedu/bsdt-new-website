@@ -32,9 +32,9 @@ export const pageSections = [
   { id: "overview", label: "Overview" },
   { id: "experience", label: "Experience" },
   { id: "bali", label: "Bali" },
-  { id: "highlights", label: "Highlights" },
+  { id: "highlights", label: "Studio Moments" },
   { id: "learning", label: "Learning" },
-  { id: "explore", label: "Explore" },
+  { id: "explore", label: "Bali Explorations" },
 ];
 
 export const benefits = [
@@ -111,37 +111,37 @@ export const baliGallery: InternshipPhoto[] = [
 
 export const highlightPhotos: InternshipPhoto[] = [
   { src: hlPresentation.url, alt: "An intern presenting design boards to a studio team", caption: "Presenting to the studio" },
-  { src: hlModel.url, alt: "Hands building a bamboo scale model", caption: "Model making" },
-  { src: hlSite.url, alt: "Interns taking measurements on a project site", caption: "On site" },
   { src: hlBrainstorm.url, alt: "Interns brainstorming at a wall of sketches and notes", caption: "Ideas in progress" },
   { src: hlRender.url, alt: "An intern working on a 3D interior rendering", caption: "Design development" },
+  { src: baliStudio.url, alt: "Interns working in an open-air design studio", caption: "Inside the workplace" },
+  { src: baliMentor.url, alt: "A mentor explaining a scale model to interns", caption: "Mentor conversations" },
+  { src: exReview.url, alt: "An intern sharing a printed portfolio with designers", caption: "Portfolio reviews" },
 ];
 
 export const learningPhotos: InternshipPhoto[] = [
   { src: lbWorkshop.url, alt: "An artisan teaching bamboo weaving to students", label: "Workshops" },
   { src: lbSession.url, alt: "An academic session in an open pavilion", label: "Academic Sessions" },
   { src: lbMaterials.url, alt: "Students exploring natural material samples", label: "Design Explorations" },
-  { src: lbTemple.url, alt: "Students sketching a traditional temple gateway", label: "Site Visits" },
-  { src: lbCulture.url, alt: "Students learning a traditional craft with local hosts", label: "Cultural Experiences" },
+  { src: hlModel.url, alt: "Hands building a bamboo scale model", caption: "Hands-on model making" },
+  { src: hlSite.url, alt: "Interns taking measurements on a project site", caption: "Educational site visits" },
 ];
 
 export const explorePhotos: InternshipPhoto[] = [
   {
     src: exStreet.url,
     alt: "Students walking through a street lined with craft shops",
-    label: "Discover",
-    caption: "Every day begins with something new to observe — streets, crafts, materials and ways of living that feed back into the work.",
+    caption: "Exploring local craft streets",
   },
   {
-    src: exReview.url,
-    alt: "An intern sharing a printed portfolio with designers",
-    label: "Create",
-    caption: "Studio work builds towards reviews with practising designers, where ideas are tested, refined and presented.",
+    src: lbTemple.url,
+    alt: "Students sketching a traditional temple gateway",
+    caption: "Architecture and cultural spaces",
   },
   {
     src: exSunset.url,
     alt: "Students sitting together on a beach at sunset",
-    label: "Belong",
-    caption: "Living and working together abroad builds confidence, independence and friendships that last well beyond the internship.",
+    caption: "Experiencing the coastal landscape",
   },
+  { src: baliTerraces.url, alt: "Students sketching beside Bali rice terraces", caption: "Sketching the landscape" },
+  { src: lbCulture.url, alt: "Students learning a traditional craft with local hosts", caption: "Local craftsmanship" },
 ];

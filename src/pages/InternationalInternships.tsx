@@ -1,19 +1,13 @@
 import React, { useState } from "react";
 import { Helmet } from "react-helmet-async";
-import { Briefcase, Camera, Check, FolderOpen, Hammer, MapPin, Users } from "lucide-react";
+import { Briefcase, Check, FolderOpen, Hammer, MapPin, Users } from "lucide-react";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
 import { Badge } from "@/components/ui/badge";
 import { AnimatedButton } from "@/components/ui-elements/AnimatedButton";
 import { RevealSection } from "@/components/ui-elements/RevealSection";
 import { EnquiryFormSection } from "@/components/home/EnquiryFormSection";
-import {
-  Carousel,
-  CarouselContent,
-  CarouselItem,
-  CarouselNext,
-  CarouselPrevious,
-} from "@/components/ui/carousel";
+import { PhotoCarousel } from "@/components/international-internships/PhotoCarousel";
 import { PhotoLightbox } from "@/components/international-internships/PhotoLightbox";
 import {
   baliGallery,
@@ -252,112 +246,31 @@ const InternationalInternships: React.FC = () => {
           </div>
         </section>
 
-        {/* Internship Highlights */}
-        <section id="highlights" className="scroll-mt-28 overflow-hidden bg-white py-16 md:py-24">
-          <div className="container mx-auto px-6 md:px-8">
-            <Carousel opts={{ align: "start", loop: true }}>
-              <div className="flex items-end justify-between gap-6">
-                <SectionHeading eyebrow="Internship Highlights" title="Moments from the studio" />
-                <div className="hidden shrink-0 gap-2 sm:flex">
-                  <CarouselPrevious className="static translate-y-0 border-bsd-gray text-bsd-gray" />
-                  <CarouselNext className="static translate-y-0 border-bsd-gray text-bsd-gray" />
-                </div>
-              </div>
-              <CarouselContent className="mt-10">
-                {highlightPhotos.map((photo, i) => (
-                  <CarouselItem key={photo.src} className="basis-[85%] sm:basis-1/2 lg:basis-[40%]">
-                    <button
-                      type="button"
-                      onClick={() => open(highlightPhotos, i)}
-                      aria-label={`Open photo: ${photo.caption}`}
-                      className="block w-full text-left"
-                    >
-                      <img
-                        src={photo.src}
-                        alt={photo.alt}
-                        loading="lazy"
-                        className="aspect-[4/3] w-full object-cover"
-                      />
-                      <p className="mt-3 flex items-center gap-2 text-sm font-medium text-bsd-gray">
-                        <Camera className="h-4 w-4 text-bsd-orange" />
-                        {photo.caption}
-                      </p>
-                    </button>
-                  </CarouselItem>
-                ))}
-              </CarouselContent>
-            </Carousel>
-          </div>
-        </section>
-
-        {/* Learning Beyond the Studio */}
-        <section id="learning" className="scroll-mt-28 bg-bsd-light-gray py-16 md:py-24">
-          <div className="container mx-auto px-6 md:px-8">
-            <SectionHeading
-              eyebrow="Learning Beyond the Studio"
-              title="The place becomes the classroom"
-              intro="Alongside studio work, students take part in workshops, academic sessions, design explorations, site visits and cultural experiences."
-            />
-            <div className="mt-12 grid grid-cols-2 gap-3 lg:grid-cols-6">
-              {learningPhotos.map((photo, i) => (
-                <button
-                  key={photo.src}
-                  type="button"
-                  onClick={() => open(learningPhotos, i)}
-                  aria-label={`Open photo: ${photo.label}`}
-                  className={`group relative overflow-hidden ${
-                    i < 2 ? "lg:col-span-3" : "lg:col-span-2"
-                  } ${i === 4 ? "col-span-2" : ""}`}
-                >
-                  <img
-                    src={photo.src}
-                    alt={photo.alt}
-                    loading="lazy"
-                    className="aspect-[4/3] h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
-                  />
-                  <span className="absolute left-3 top-3 bg-bsd-orange px-3 py-1 text-xs font-semibold uppercase tracking-wider text-white">
-                    {photo.label}
-                  </span>
-                </button>
-              ))}
-            </div>
-          </div>
-        </section>
-
-        {/* Explore the Experience */}
-        <section id="explore" className="scroll-mt-28 bg-white py-16 md:py-24">
-          <div className="container mx-auto px-6 md:px-8">
-            <SectionHeading eyebrow="Explore the Experience" title="Discover. Create. Belong." />
-            <div className="mt-12 space-y-12 md:space-y-20">
-              {explorePhotos.map((photo, i) => (
-                <RevealSection key={photo.src}>
-                  <figure className="grid items-center gap-6 md:grid-cols-12 md:gap-12">
-                    <button
-                      type="button"
-                      onClick={() => open(explorePhotos, i)}
-                      aria-label={`Open photo: ${photo.label}`}
-                      className={`md:col-span-8 ${i % 2 === 1 ? "md:order-2" : ""}`}
-                    >
-                      <img
-                        src={photo.src}
-                        alt={photo.alt}
-                        loading="lazy"
-                        className="aspect-[3/2] w-full object-cover"
-                      />
-                    </button>
-                    <figcaption className="md:col-span-4">
-                      <span className="font-display text-sm font-bold text-bsd-orange">
-                        {String(i + 1).padStart(2, "0")}
-                      </span>
-                      <h3 className="mt-2 font-display text-3xl font-bold text-bsd-gray">{photo.label}</h3>
-                      <p className="mt-3 leading-relaxed text-foreground/70">{photo.caption}</p>
-                    </figcaption>
-                  </figure>
-                </RevealSection>
-              ))}
-            </div>
-          </div>
-        </section>
+        <PhotoCarousel
+          id="highlights"
+          eyebrow="Internship Highlights"
+          title="Moments from the Studio"
+          intro="Real briefs, shared ideas and mentor conversations — a closer look at life inside a professional design studio."
+          photos={highlightPhotos}
+          onOpen={open}
+        />
+        <PhotoCarousel
+          id="learning"
+          eyebrow="Workshops & Learning"
+          title="Learning Beyond the Studio"
+          intro="Hands-on workshops, expert sessions, material exploration and educational site visits bring new perspectives to design."
+          photos={learningPhotos}
+          muted
+          onOpen={open}
+        />
+        <PhotoCarousel
+          id="explore"
+          eyebrow="Explore Bali"
+          title="The Place Becomes the Classroom"
+          intro="Bali’s architecture, landscapes, local craftsmanship and cultural spaces become places to observe, sketch and discover."
+          photos={explorePhotos}
+          onOpen={open}
+        />
 
         <EnquiryFormSection />
       </main>
