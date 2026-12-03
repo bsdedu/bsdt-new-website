@@ -13,11 +13,9 @@ import {
   baliGallery,
   benefits,
   experiences,
-  explorePhotos,
   formats,
   heroPhoto,
-  highlightPhotos,
-  learningPhotos,
+  internshipHighlightPhotos,
   pageSections,
   type InternshipPhoto,
 } from "@/components/international-internships/internshipData";
@@ -249,26 +247,9 @@ const InternationalInternships: React.FC = () => {
         <PhotoCarousel
           id="highlights"
           eyebrow="Internship Highlights"
-          title="Moments from the Studio"
-          intro="Real briefs, shared ideas and mentor conversations — a closer look at life inside a professional design studio."
-          photos={highlightPhotos}
-          onOpen={open}
-        />
-        <PhotoCarousel
-          id="learning"
-          eyebrow="Workshops & Learning"
-          title="Learning Beyond the Studio"
-          intro="Hands-on workshops, expert sessions, material exploration and educational site visits bring new perspectives to design."
-          photos={learningPhotos}
-          muted
-          onOpen={open}
-        />
-        <PhotoCarousel
-          id="explore"
-          eyebrow="Explore Bali"
-          title="The Place Becomes the Classroom"
-          intro="Bali’s architecture, landscapes, local craftsmanship and cultural spaces become places to observe, sketch and discover."
-          photos={explorePhotos}
+          title="Moments from the Studio and Beyond"
+          intro="Real briefs and mentor conversations inside a professional design studio, alongside hands-on workshops, expert sessions, material exploration and site visits."
+          photos={internshipHighlightPhotos}
           onOpen={open}
         />
 
