@@ -7,6 +7,7 @@ import { Badge } from "@/components/ui/badge";
 import { AnimatedButton } from "@/components/ui-elements/AnimatedButton";
 import { RevealSection } from "@/components/ui-elements/RevealSection";
 import { EnquiryFormSection } from "@/components/home/EnquiryFormSection";
+import { FeatureCarousel } from "@/components/international-internships/FeatureCarousel";
 import { PhotoCarousel } from "@/components/international-internships/PhotoCarousel";
 import { PhotoLightbox } from "@/components/international-internships/PhotoLightbox";
 import {
@@ -216,30 +217,12 @@ const InternationalInternships: React.FC = () => {
               </p>
             </div>
 
-            <div className="mt-12 grid gap-3 md:grid-cols-3 md:grid-rows-2">
-              {baliGallery.map((photo, i) => (
-                <button
-                  key={photo.src}
-                  type="button"
-                  onClick={() => open(baliGallery, i)}
-                  aria-label={`Open photo: ${photo.caption}`}
-                  className={`group relative overflow-hidden ${
-                    i === 0 ? "md:col-span-2 md:row-span-2" : i === 3 ? "md:col-span-3" : ""
-                  }`}
-                >
-                  <img
-                    src={photo.src}
-                    alt={photo.alt}
-                    loading="lazy"
-                    className={`h-full w-full object-cover transition-transform duration-500 group-hover:scale-105 ${
-                      i === 3 ? "aspect-[21/9]" : "aspect-[3/2]"
-                    }`}
-                  />
-                  <span className="absolute bottom-0 left-0 bg-bsd-gray/85 px-4 py-2 text-sm font-medium text-white">
-                    {photo.caption}
-                  </span>
-                </button>
-              ))}
+            <div className="mt-10">
+              <FeatureCarousel
+                label="First Bali International Internship photographs"
+                photos={baliGallery}
+                onOpen={open}
+              />
             </div>
           </div>
         </section>

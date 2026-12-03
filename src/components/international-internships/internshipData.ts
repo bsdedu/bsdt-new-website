@@ -16,6 +16,7 @@ export interface InternshipPhoto {
   src: string;
   alt: string;
   caption?: string;
+  description?: string;
   label?: string;
 }
 
@@ -97,10 +98,10 @@ export const experiences = [
 ];
 
 export const baliGallery: InternshipPhoto[] = [
-  { src: baliGroup.url, alt: "Students outside a bamboo building in Bali", caption: "Arriving in Bali" },
-  { src: baliStudio.url, alt: "Interns working in an open-air design studio", caption: "Days in the studio" },
-  { src: baliMentor.url, alt: "A mentor explaining a scale model to interns", caption: "Learning from mentors" },
-  { src: baliTerraces.url, alt: "Students sketching beside rice terraces", caption: "Sketching on location" },
+  { src: baliGroup.url, alt: "Students outside a bamboo building in Bali", caption: "Arriving in Bali", description: "The first BSDT cohort begins its international internship on the island." },
+  { src: baliStudio.url, alt: "Interns working in an open-air design studio", caption: "Days in the studio", description: "Working alongside practising designers on live studio briefs." },
+  { src: baliMentor.url, alt: "A mentor explaining a scale model to interns", caption: "Learning from mentors", description: "Reviews and one-to-one guidance from studio mentors." },
+  { src: baliTerraces.url, alt: "Students sketching beside rice terraces", caption: "Sketching on location", description: "Observing and drawing Bali's landscape first-hand." },
 ];
 
 export const highlightPhotos: InternshipPhoto[] = [
