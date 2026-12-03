@@ -77,7 +77,6 @@ export const navStructure: NavStructure[] = [
       { name: 'Schedule a counselling call', href: '/request-information' },
       { name: 'Schedule a Campus Visit', href: '/plan-a-visit' },
       { name: 'Accommodation and Transport', href: '/housing-transport' },
-      { name: 'Studio BSD', href: '/studio-bsd' },
       { name: 'FAQs', href: '/request-information' }
     ]
   },
