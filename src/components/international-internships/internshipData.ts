@@ -29,6 +29,7 @@ export const pageSections = [
   { id: "overview", label: "Overview" },
   { id: "experience", label: "Experience" },
   { id: "bali", label: "Bali" },
+  { id: "learning", label: "Learning Beyond the Studio" },
   { id: "highlights", label: "Highlights" },
 ];
 
@@ -98,10 +99,10 @@ export const experiences = [
 ];
 
 export const baliGallery: InternshipPhoto[] = [
-  { src: baliGroup.url, alt: "Students outside a bamboo building in Bali", caption: "Arriving in Bali", description: "The first BSDT cohort begins its international internship on the island." },
-  { src: baliStudio.url, alt: "Interns working in an open-air design studio", caption: "Days in the studio", description: "Working alongside practising designers on live studio briefs." },
-  { src: baliMentor.url, alt: "A mentor explaining a scale model to interns", caption: "Learning from mentors", description: "Reviews and one-to-one guidance from studio mentors." },
-  { src: baliTerraces.url, alt: "Students sketching beside rice terraces", caption: "Sketching on location", description: "Observing and drawing Bali's landscape first-hand." },
+  { src: baliGroup.url, alt: "Students outside a bamboo building in Bali", caption: "Discovering New Places", description: "The first BSDT cohort begins its international internship on the island." },
+  { src: baliStudio.url, alt: "Interns working in an open-air design studio", caption: "Students Engaging", description: "Working alongside practising designers on live studio briefs." },
+  { src: baliMentor.url, alt: "A mentor explaining a scale model to interns", caption: "Learning with Mentors", description: "Reviews and one-to-one guidance from studio mentors." },
+  { src: baliTerraces.url, alt: "Students sketching beside rice terraces", caption: "Exploring the Landscape", description: "Observing and drawing Bali's landscape first-hand." },
 ];
 
 export const highlightPhotos: InternshipPhoto[] = [
@@ -122,3 +123,28 @@ export const learningPhotos: InternshipPhoto[] = [
 ];
 
 export const internshipHighlightPhotos: InternshipPhoto[] = [...highlightPhotos, ...learningPhotos];
+
+export type LearningCategory = "Site Visit" | "Guest Talk" | "Special Feature";
+
+export interface LearningExperience {
+  title: string;
+  category: LearningCategory;
+  /** Real programme photograph; leave unset until one is supplied. */
+  photo?: InternshipPhoto;
+  /** Only supplied wording; never invented. */
+  description?: string;
+}
+
+/** Saturday learning experiences from the first Bali International Internship, in programme order. */
+export const learningExperiences: LearningExperience[] = [
+  { title: "Byrd House & Sundari Sanur", category: "Site Visit" },
+  { title: "Climate Responsive Design with Rakesh", category: "Guest Talk" },
+  { title: "Nuanu & Lokale Pererenan", category: "Site Visit" },
+  { title: "JIA Curated", category: "Site Visit" },
+  { title: "Tegenungan & Bamboo Village", category: "Site Visit" },
+  { title: "Disaster Resistant Architecture", category: "Guest Talk" },
+  { title: "Puputan & Museum Le Mayur", category: "Site Visit" },
+  { title: "Maket Making", category: "Guest Talk" },
+  { title: "Interview Footage", category: "Special Feature" },
+  { title: "Pengelipuran, Tampak Siring & Bamboo Artisan", category: "Site Visit" },
+];

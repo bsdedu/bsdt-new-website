@@ -7,3 +7,4 @@
 - Define the Diploma timeline in the shared programme structure module and render one shared certification pathway without per-page overrides, so academic and internship durations cannot diverge.
 - Keep International Internships as its own page with its copy and photo lists in `src/components/international-internships/internshipData.ts`, so galleries can be swapped without touching layout.
 - Render the internship multi-photo sections through the shared Embla-based PhotoCarousel and the single-photo Bali feature through FeatureCarousel, so swipe, navigation and photo proportions remain consistent.
+- Render the Bali Saturday learning experiences through LearningCarousel from the `learningExperiences` list, leaving photo and description unset until the user supplies real ones, so nothing invented is shown as programme content.

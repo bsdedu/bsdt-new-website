@@ -8,6 +8,7 @@ import { AnimatedButton } from "@/components/ui-elements/AnimatedButton";
 import { RevealSection } from "@/components/ui-elements/RevealSection";
 import { EnquiryFormSection } from "@/components/home/EnquiryFormSection";
 import { FeatureCarousel } from "@/components/international-internships/FeatureCarousel";
+import { LearningCarousel } from "@/components/international-internships/LearningCarousel";
 import { PhotoCarousel } from "@/components/international-internships/PhotoCarousel";
 import { PhotoLightbox } from "@/components/international-internships/PhotoLightbox";
 import {
@@ -17,6 +18,7 @@ import {
   formats,
   heroPhoto,
   internshipHighlightPhotos,
+  learningExperiences,
   pageSections,
   type InternshipPhoto,
 } from "@/components/international-internships/internshipData";
@@ -226,6 +228,14 @@ const InternationalInternships: React.FC = () => {
             </div>
           </div>
         </section>
+
+        <LearningCarousel
+          id="learning"
+          eyebrow="Saturday Learning"
+          title="Learning Beyond the Studio"
+          intro="Six site visits, three guest talks and interview footage from the Saturdays of BSDT's first Bali International Internship."
+          items={learningExperiences}
+        />
 
         <PhotoCarousel
           id="highlights"

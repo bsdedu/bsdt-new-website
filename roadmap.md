@@ -16,3 +16,4 @@
 - [x] Update all Diploma pages to the inclusive 12-month (8 + 4) timeline.
 - [x] Verify academic, portfolio and internship durations across every Diploma route.
 - [x] Replace the three internship photo sections with compact themed carousels and verify desktop navigation and mobile swiping.
+- [ ] Add real photos and the interview video to Learning Beyond the Studio (waiting on the user to supply them).
