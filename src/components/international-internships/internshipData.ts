@@ -1,4 +1,4 @@
-import baliGroup from "@/assets/international-internships/bali-group.jpg.asset.json";
+import baliCohort from "@/assets/international-internships/bali-first-cohort.jpg.asset.json";
 import baliStudio from "@/assets/international-internships/bali-studio.jpg.asset.json";
 import baliTerraces from "@/assets/international-internships/bali-terraces.jpg.asset.json";
 import baliMentor from "@/assets/international-internships/bali-mentor.jpg.asset.json";
@@ -20,10 +20,14 @@ export interface InternshipPhoto {
   label?: string;
 }
 
-export const heroPhoto: InternshipPhoto = {
-  src: baliGroup.url,
-  alt: "Design students together outside a bamboo building in Bali",
-};
+/** Images used in more than one place: source and base alt text are defined once, each placement adds its own caption. */
+const shared = {
+  cohort: { src: baliCohort.url, alt: "BSDT's first Bali internship group standing together beneath a woven bamboo roof" },
+  studio: { src: baliStudio.url, alt: "Interns working in an open-air design studio" },
+  mentor: { src: baliMentor.url, alt: "A mentor explaining a scale model to interns" },
+} satisfies Record<string, InternshipPhoto>;
+
+export const heroPhoto: InternshipPhoto = shared.cohort;
 
 export const pageSections = [
   { id: "overview", label: "Overview" },
@@ -99,9 +103,9 @@ export const experiences = [
 ];
 
 export const baliGallery: InternshipPhoto[] = [
-  { src: baliGroup.url, alt: "Students outside a bamboo building in Bali", caption: "Discovering New Places", description: "The first BSDT cohort begins its international internship on the island." },
-  { src: baliStudio.url, alt: "Interns working in an open-air design studio", caption: "Students Engaging", description: "Working alongside practising designers on live studio briefs." },
-  { src: baliMentor.url, alt: "A mentor explaining a scale model to interns", caption: "Learning with Mentors", description: "Reviews and one-to-one guidance from studio mentors." },
+  { ...shared.cohort, caption: "Discovering New Places", description: "The first BSDT cohort begins its international internship on the island." },
+  { ...shared.studio, caption: "Students Engaging", description: "Working alongside practising designers on live studio briefs." },
+  { ...shared.mentor, caption: "Learning with Mentors", description: "Reviews and one-to-one guidance from studio mentors." },
   { src: baliTerraces.url, alt: "Students sketching beside rice terraces", caption: "Exploring the Landscape", description: "Observing and drawing Bali's landscape first-hand." },
 ];
 
@@ -109,8 +113,8 @@ export const highlightPhotos: InternshipPhoto[] = [
   { src: hlPresentation.url, alt: "An intern presenting design boards to a studio team", caption: "Presenting to the studio" },
   { src: hlBrainstorm.url, alt: "Interns brainstorming at a wall of sketches and notes", caption: "Ideas in progress" },
   { src: hlRender.url, alt: "An intern working on a 3D interior rendering", caption: "Design development" },
-  { src: baliStudio.url, alt: "Interns working in an open-air design studio", caption: "Inside the workplace" },
-  { src: baliMentor.url, alt: "A mentor explaining a scale model to interns", caption: "Mentor conversations" },
+  { ...shared.studio, caption: "Inside the workplace" },
+  { ...shared.mentor, caption: "Mentor conversations" },
   { src: exReview.url, alt: "An intern sharing a printed portfolio with designers", caption: "Portfolio reviews" },
 ];
 
